@@ -1,3 +1,4 @@
+> **Note:** This project was generated primarily with AI tools as a learning exercise. I did not independently implement it.
 # Karigo - Service Marketplace Platform
 
 A modern service marketplace platform (similar to Urban Company/Fiverr) built with **React + Vite** and **Node.js + Express**. Connect customers with verified service professionals for fast, reliable, and hassle-free service delivery.
